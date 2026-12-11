@@ -1,0 +1,28 @@
+================================================================================
+COPYRIGHT AND TRADEMARK (™) NOTICE — EOLO PLATFORM
+================================================================================
+
+Product: Eolo Platform (Eolo) — Binaries: eolo.exe and eolo-cli.exe
+Version: 2026.12.10.0
+Date: December 10, 2026
+Author & Copyright Holder: Fernando Nillsson Cidade (Natural Person, Brazil)
+Official Support Channel: linceu_lighthouse@outlook.com
+Public Repository (GitHub): https://github.com/fernandoncidade/EoloPlatform_rs
+Microsoft Store ID: 9NHTCM7PZ9MM
+
+Copyright (C) 2025-2026 Fernando Nillsson Cidade. All rights reserved over original documentation, visual identity, and institutional materials.
+
+1. EXCLUSIVE OWNERSHIP AND BOUNDARY BETWEEN SOURCE CODE AND DOCUMENTATION
+The Eolo Platform software (eolo.exe and eolo-cli.exe), its Rust architecture, and its original documentation are intellectual works authored by Fernando Nillsson Cidade, protected under Brazilian Laws No. 9,609/1998 and No. 9,610/1998 and the Berne Convention:
+- Source Code (GitHub): Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0-only — full text in LICENSE), ensuring freedom to inspect, modify, compile, redistribute, and commercially distribute versions subject to full compliance with AGPLv3.
+- Free Official Binaries (Microsoft Store): Distributed free of charge under the official Microsoft Store End User License Agreement (EULA) and Liability Limitation Clauses (CLC), without restricting any freedoms granted by GNU AGPLv3 over the source code.
+- Original Documentation and Institutional Assets (All Rights Reserved): Manuals (MANUAL.md), README.md, guides under docs/, and institutional texts under src/assets/ remain the exclusive copyright of the original author. Downstream forks must prepare and maintain their own documentation, EULA, Privacy Policy, and institutional notices.
+
+2. TRADEMARK, AUTHORSHIP, AND BRANDING PROTECTION ("Eolo Platform"™ / "Eolo"™)
+The names "Eolo Platform"™, "Eolo"™, logos, icons (.ico/.png), official screenshots, and visual identity elements belong exclusively to Fernando Nillsson Cidade (unregistered trademarks identified by ™). Pursuant to Sections 7(c) and 7(e) of GNU AGPLv3, the source code license grants NO permission to use the author's name, trademarks, logos, or endorsement to promote or distribute modified versions or derivative forks; forks must adopt distinct names and compile cleanly without the `official-branding` feature.
+
+3. THIRD-PARTY OPEN-SOURCE COMPONENTS AND ABNT STANDARDS
+Third-party crates and fonts retain their respective copyrights (MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC, Zlib, BSL-1.0, Unicode-3.0, OFL-1.1, Ubuntu Font Licence 1.0, and SQLite Public Domain), listed in src/assets/NOTICES/. Technical standards ABNT NBR 6123:2023, NBR 8800:2024, and NBR 6118:2023 belong solely to ABNT and are never reproduced herein.
+
+4. ACADEMIC NOTICE, ERROR RISK & NON-PRODUCTION WARNING
+Free auxiliary software intended primarily for academic study and preliminary checks; it does NOT replace a legally qualified engineer or architect (CONFEA/CREA/CAU), may contain coding or mathematical errors, and MUST NOT be used as a standalone tool in production without manual verification and cross-checking with consolidated Civil Engineering software.

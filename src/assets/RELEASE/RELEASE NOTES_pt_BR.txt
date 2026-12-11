@@ -1,0 +1,89 @@
+Versão: 2026.12.10.0
+Data de Lançamento: 10 de dezembro de 2026
+
+DESTAQUES DA VERSÃO 2026.12.10.0:
+
+- Realização de uma revisão abrangente de segurança e privacidade em todo o aplicativo e em seus materiais de apoio, removendo referências desnecessárias a identificadores internos de certificação e a pastas pessoais de trabalho, preservando integralmente a identificação oficial do programa e sua integração normal com o sistema operacional.
+- Retirada do antigo recurso auxiliar interno utilizado para controle de versões e datas, transferindo essa atividade para uma ferramenta externa dedicada e deixando o conjunto do projeto mais leve, organizado e focado exclusivamente no aplicativo principal e na ferramenta de linha de comando.
+- Limpeza de arquivos residuais e de rotinas auxiliares antigas vinculadas ao recurso descontinuado, eliminando itens obsoletos e tornando a preparação e a manutenção do aplicativo mais simples e organizadas.
+- Atualização da numeração de versão e da data de publicação na janela Sobre, no manual integrado e no rodapé dos memoriais de cálculo gerados em português e inglês, corrigindo marcações que ainda exibiam versões anteriores e preservando os avisos obrigatórios sobre finalidade acadêmica, possibilidade de erros e necessidade de conferência independente.
+- Sincronização completa de versão e data em todos os documentos de apoio, termos de uso, cláusulas de limitação de responsabilidade, política de privacidade, aviso de direitos autorais e marcas, histórico do aplicativo, manuais, guias informativos e formulários de relato de problemas nos dois idiomas, garantindo informações uniformes e atualizadas para o usuário.
+- Confirmação integral de estabilidade e qualidade após a limpeza e a reorganização realizadas, validando a exibição das janelas nos dois idiomas, a apresentação correta dos avisos obrigatórios e das licenças, bem como o funcionamento regular dos cálculos preliminares tanto na interface visual quanto na ferramenta de linha de comando.
+
+--------------------------------------------------------------------------------
+
+Versão: 2026.12.1.0
+Data de Lançamento: 1 de dezembro de 2026
+
+DESTAQUES DA VERSÃO 2026.12.1.0:
+
+- Inclusão de uma janela de aviso técnico obrigatório na primeira abertura do aplicativo, apresentando seis orientações claras sobre a finalidade acadêmica e preliminar da ferramenta, a possibilidade de erros e a necessidade de conferência independente por profissional habilitado, com registro local da confirmação para não repetir a solicitação nas aberturas seguintes.
+- Adição da consulta de versão na ferramenta de linha de comando para exibir rapidamente a versão instalada, o canal de suporte, o resumo de licenciamento e as limitações técnicas, além da inclusão de um aviso de estudo preliminar e conferência independente ao final dos resultados de cálculo.
+- Aprimoramento e ampliação da seção final de avisos técnicos nos memoriais de cálculo gerados nos dois idiomas, detalhando a análise de pressões internas e beirais, a atuação indispensável de profissionais habilitados, a vedação ao uso isolado em produção e a orientação de impressão voltada ao estudo e à revisão independente.
+- Reorganização da janela Sobre para maior clareza, identificando explicitamente a aba de termos de uso da Microsoft Store, corrigindo o aviso de direitos autorais e marcas em português, mantendo apenas as doze licenças de terceiros efetivamente utilizadas e exibindo mensagens informativas padronizadas quando os documentos institucionais oficiais não estiverem presentes em versões comunitárias.
+- Revisão e unificação completa dos termos de uso, cláusulas de limitação de responsabilidade, política de privacidade, manuais e guias de apoio em português e inglês, esclarecendo a distribuição totalmente gratuita na Microsoft Store, o licenciamento aberto do projeto, a proteção da documentação e da marca originais e o funcionamento integralmente local sem coleta de dados pessoais.
+- Melhoria na localização dos documentos de apoio e no carregamento da identidade visual do aplicativo, garantindo exibição consistente do ícone nas versões oficiais e permitindo que versões comunitárias funcionem com estabilidade mesmo sem os elementos visuais e institucionais reservados.
+- Padronização da identificação de autoria e licenciamento em todo o projeto, ampliação do controle de versões e datas para manter a política de privacidade dedicada sempre sincronizada com os demais documentos e reforço das verificações automáticas de qualidade para validar a clareza, o tamanho e a consistência dos avisos legais, licenças e textos nos dois idiomas.
+
+--------------------------------------------------------------------------------
+
+Versão: 2026.11.22.0
+Data de Lançamento: 22 de novembro de 2026
+
+DESTAQUES DA VERSÃO 2026.11.22.0:
+
+- Inclusão de termo técnico obrigatório na primeira abertura do programa com seis advertências explícitas de estudo acadêmico/preliminar, risco de erros e conferência independente antes de uso prático.
+- Adequação integral dos documentos de licenciamento (GNU AGPLv3 no código-fonte, reserva autoral sobre documentação e marca originais, e EULA/CLC específicos para distribuição 100% gratuita na Microsoft Store), Política de Privacidade e limpeza para 12 licenças de terceiros em uso.
+- Atualização da base do aplicativo para um padrão mais moderno, trazendo maior estabilidade, confiabilidade operacional e melhor preparação para futuras melhorias da plataforma.
+- Distribuição do aplicativo reorganizada e mais leve, mantendo exclusivamente os arquivos, documentos, licenças e ícones indispensáveis para o pleno funcionamento do programa e removendo itens extras desnecessários.
+- Controle de versões e datas ampliado e reorganizado para manter todos os documentos de apoio, manuais, manifestos de publicação e instaladores sempre alinhados e consistentes entre si.
+- Rotina de verificação de qualidade consolidada em uma execução unificada de testes, fortalecendo a conferência contínua dos cálculos de estudo, das telas interativas e dos textos informativos nos dois idiomas.
+- Galeria de imagens da interface e documentação de apoio revisadas e reorganizadas em português e inglês, assegurando visualização correta das telas e informações sempre atualizadas para o usuário.
+
+--------------------------------------------------------------------------------
+
+NOTAS DE LANÇAMENTO (RELEASE NOTES) — EOLO PLATFORM
+===================================================
+
+Versão: 2026.11.11.0
+Data de Lançamento: 11 de novembro de 2026
+Autor: Fernando Nillsson Cidade (Pessoa Física, Brasil)
+Canal Oficial de Suporte: linceu_lighthouse@outlook.com
+Canal de Distribuição Oficial: Microsoft Store (Pacote MSIX Gratuito)
+
+DESTAQUES DA VERSÃO 2026.11.11.0:
+================================
+
+1. MODELO HÍBRIDO DE LICENCIAMENTO E CONFORMIDADE MICROSOFT STORE:
+ - Código-fonte público no GitHub sob a licença GNU Affero General Public License v3.0 (AGPL-3.0-only), com termos adicionais sob as Seções 7(c)/(e) protegendo a marca "Eolo Platform"™ e a autoria da documentação original.
+ - Distribuição gratuita na Microsoft Store regida por Contrato de Licença de Usuário Final (EULA) e Cláusulas de Limitação de Responsabilidade (CLC), sem restringir os direitos previstos na GNU AGPLv3 sobre o código-fonte.
+ - Formalização do Contrato de Licença de Contribuidor (CLA) e DCO para submissões.
+ - Atendimento integral às diretrizes de submissão MSIX do Partner Center e à Política 10.5.1 da Microsoft Store quanto à transparência de privacidade.
+
+2. CONFORMIDADE COM A LEGISLAÇÃO BRASILEIRA (LEI Nº 9.609/1998, LGPD E CDC):
+ - Estabelecimento do prazo de validade técnica de 12 (doze) meses (art. 7º da Lei nº 9.609/1998) e garantia de serviços técnicos complementares de manutenção corretiva e suporte gratuito por e-mail no território nacional (art. 8º).
+ - Política de Privacidade e termos alinhados à LGPD (Lei nº 13.709/2018), com arquitetura 100% Local-First e zero telemetria própria na aplicação.
+ - Cláusula de salvaguarda expressa dos direitos irrenunciáveis do consumidor (CDC, Lei nº 8.078/1990 — arts. 24, 25, 46, 51 I, 54 §4º e 101 I).
+
+3. INTEGRAÇÃO VISUAL NATIVA COM O WINDOWS 11:
+ - Incorporação do ícone de alta resolução oficial (eolo.ico) nos recursos PE dos binários compilados (eolo.exe e eolo-cli.exe) via winres, exibindo a identidade visual nativamente no Windows Explorer e na Área de Trabalho.
+ - Vinculação do AppUserModelID explícito ("fernandoncidade.EoloPlatform") para agrupamento e exibição dedicada do ícone na barra de tarefas do Windows 11.
+ - Injeção do ícone no ViewportBuilder do eframe para renderização na barra de títulos da janela e no alternador Alt+Tab.
+
+4. MOTOR ANALÍTICO DIDÁTICO (REFERÊNCIA: ABNT NBR 6123:2023):
+ - Base de dados referencial com 49 estações meteorológicas da Força Aérea Brasileira (FAB) e 27 Unidades Federativas (Ref. Tabela C.1 e Figura 1).
+ - Rotinas de estudo para fatores S1 (Ref. Item 5.2), S2 (Ref. Item 5.3 — Categorias I a V e Classes A, B e C), S3 (Ref. Item 5.4 — Grupos 1 a 5 e redução de 0,92 para vedação), velocidade Vk e pressão q.
+ - Interpolação contínua didática de coeficientes externos (Cpe/Ce — Ref. Tabelas 6, 7, 8, 10, 14) e pressão interna (Cpi — Ref. Item 6.3, aberturas dominantes e beirais).
+ - Substituição da visualização de texto normativo pela listagem exclusiva de referências bibliográficas na aba "Avisos" (Ajuda > Sobre o Eolo Platform...), em pleno respeito aos direitos autorais da ABNT (Todos os direitos reservados; proibida reprodução sem permissão por escrito).
+
+5. INTERFACE DINÂMICA EM 5 ABAS, TEMAS E BILINGUISMO EM TEMPO REAL:
+ - Transição instantânea em tempo de execução entre o Tema Escuro e o Tema Claro.
+ - Bilinguismo completo em tempo real entre Português (BR) e Inglês (US) na interface, no visualizador 2D/3D GPU e no Memorial de Cálculo exportável (HTML, Markdown, JSON).
+ - Barra de ferramentas responsiva em moldura fina e janela Sobre padronizada em 9 abas.
+ - Utilitário de linha de comando autônomo (eolo-cli.exe) para estudos e simulações em lote.
+
+6. AVISO LEGAL DE ESTUDO ACADÊMICO, RISCO DE ERROS E ISENÇÃO DE RESPONSABILIDADE:
+ - O Eolo Platform destina-se EXCLUSIVAMENTE a fins de estudo acadêmico e educacional.
+ - O software PODE CONTER ERROS de cálculo ou programação e NÃO serve como software definitivo para tomadas de decisão em produção ou ambientes de trabalho.
+ - Todos os resultados devem ser obrigatoriamente conferidos manualmente (com exemplar oficial da norma) ou por meio de ferramentas consolidadas na Engenharia Civil e supervisionados por profissional habilitado (CONFEA/CREA/CAU, Leis nº 5.194/1966, nº 6.496/1977 [ART] e nº 12.378/2010 [RRT]).
+ - Nos termos do Código Civil (arts. 186, 392, 393, 421, 927 e 945), do CDC (arts. 6º III, 14 §3º II e 39 VIII, ressalvados os direitos irrenunciáveis dos arts. 24, 25, 46, 51 I, 54 §4º e 101 I e Lei nº 9.609/1998) e de normas internacionais ("AS IS" / "WITH ALL FAULTS", UCC § 2-316, Diretiva UE 2024/2853 e GNU AGPLv3 Seções 15-16), o software não serve como ferramenta única em produção.

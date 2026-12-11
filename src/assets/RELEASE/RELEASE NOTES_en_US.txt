@@ -1,0 +1,89 @@
+Version: 2026.12.10.0
+Release Date: December 10, 2026
+
+VERSION 2026.12.10.0 HIGHLIGHTS:
+
+- Conducted a comprehensive security and privacy review across the entire application and its supporting materials, removing unnecessary references to internal certification identifiers and personal working folders, while fully preserving the program's official identification and its normal integration with the operating system.
+- Retired the former internal auxiliary feature used for version and date management, transferring this activity to a dedicated external tool and making the overall project lighter, better organized, and focused exclusively on the main application and the command-line tool.
+- Cleaned up residual files and legacy auxiliary routines linked to the discontinued feature, eliminating obsolete items and making the preparation and maintenance of the application simpler and better organized.
+- Updated the version number and publication date in the About window, in the built-in manual, and in the footer of calculation reports generated in Portuguese and English, correcting markings that still displayed previous versions and preserving the mandatory notices regarding academic purpose, the possibility of errors, and the requirement for independent verification.
+- Completed version and date synchronization across all supporting documents, terms of use, liability limitation clauses, privacy policy, copyright and trademark notice, application history, manuals, informational guides, and issue reporting forms in both languages, ensuring uniform and up-to-date information for the user.
+- Verified full stability and quality following the cleanup and reorganization, validating window display in both languages, the proper presentation of mandatory notices and licenses, as well as the consistent operation of preliminary calculations in both the visual interface and the command-line tool.
+
+--------------------------------------------------------------------------------
+
+Version: 2026.12.1.0
+Release Date: December 1, 2026
+
+VERSION 2026.12.1.0 HIGHLIGHTS:
+
+- Added a mandatory technical disclaimer window on the first launch of the application, presenting six clear notices regarding the academic and preliminary purpose of the tool, the possibility of errors, and the requirement for independent verification by a licensed professional, with local confirmation recording so the prompt is not repeated on subsequent launches.
+- Added a version lookup option to the command-line tool to quickly display the installed version, support channel, licensing summary, and technical limitations, along with a preliminary study and independent verification notice at the end of calculation results.
+- Enhanced and expanded the final technical notice section in generated calculation reports in both languages, detailing internal pressure and overhang analysis, the indispensable role of licensed professionals, the restriction against standalone production use, and printing guidance focused on study and independent review.
+- Reorganized the About window for greater clarity, explicitly labeling the Microsoft Store terms of use tab, correcting the Portuguese copyright and trademark notice, keeping only the twelve third-party licenses actually used, and displaying standardized informational messages when official institutional documents are not present in community editions.
+- Thoroughly reviewed and unified all terms of use, liability limitation clauses, privacy policy, manuals, and supporting guides in Portuguese and English, clarifying the completely free distribution on the Microsoft Store, the open licensing of the project, the protection of original documentation and branding, and fully local operation without personal data collection.
+- Improved the location of supporting documents and the loading of the application's visual identity, ensuring consistent icon display in official editions and allowing community editions to operate stably even without reserved visual and institutional assets.
+- Standardized authorship and licensing identification across the entire project, expanded version and date management to keep the dedicated privacy policy continuously synchronized with all other documents, and strengthened automated quality checks to validate the clarity, length, and consistency of legal notices, licenses, and texts in both languages.
+
+--------------------------------------------------------------------------------
+
+Version: 2026.11.22.0
+Release Date: November 22, 2026
+
+VERSION 2026.11.22.0 HIGHLIGHTS:
+
+- Added a mandatory first-launch technical disclaimer dialog presenting all six academic/auxiliary warnings, potential error notice, and mandatory independent verification rules.
+- Aligned all licensing terms (GNU AGPLv3 for source code, reserved copyright on original docs and branding, and dedicated free Microsoft Store EULA/CLC terms), updated the Privacy Policy, and pruned third-party license texts to the 12 active components.
+- Updated the application foundation to a more modern standard, delivering greater stability, operational reliability, and better readiness for future platform improvements.
+- Reorganized and streamlined the application distribution, keeping exclusively the files, documents, licenses, and icons strictly necessary for the full operation of the program while removing unnecessary extra items.
+- Expanded and reorganized version and date management so that all supporting documents, manuals, publishing manifests, and installers stay consistently aligned with one another.
+- Consolidated the quality verification routine into a unified test execution, strengthening ongoing validation of study calculations, interactive screens, and informational texts in both languages.
+- Reviewed and reorganized the interface image gallery and supporting documentation in Portuguese and English, ensuring proper display of screens and consistently up-to-date information for users.
+
+--------------------------------------------------------------------------------
+
+RELEASE NOTES — EOLO PLATFORM
+=============================
+
+Version: 2026.11.11.0
+Release Date: November 11, 2026
+Author: Fernando Nillsson Cidade (Natural Person, Brazil)
+Official Support Channel: linceu_lighthouse@outlook.com
+Official Distribution Channel: Microsoft Store (Free MSIX Package)
+
+VERSION 2026.11.11.0 HIGHLIGHTS:
+===============================
+
+1. HYBRID LICENSING MODEL & MICROSOFT STORE COMPLIANCE:
+ - Public open-source code on GitHub under the GNU Affero General Public License v3.0 (AGPL-3.0-only), with additional terms under Sections 7(c)/(e) protecting the "Eolo Platform"™ brand and original authorship of documentation.
+ - Free official edition distributed through the Microsoft Store under the End User License Agreement (EULA) and Liability Limitation Clauses (CLC), without restricting GNU AGPLv3 source freedoms.
+ - Formal Contributor License Agreement (CLA) and DCO framework for repository PRs.
+ - Complete alignment with Partner Center MSIX submission guidelines and Microsoft Store Policy 10.5.1 regarding transparent privacy practices.
+
+2. COMPLIANCE WITH BRAZILIAN STATUTORY LAW (LAW NO. 9,609/1998, LGPD & CDC):
+ - Formal establishment of a 12-month technical validity period (Art. 7 of Brazilian Software Law No. 9,609/1998) and guaranteed complementary technical services via maintenance updates and free e-mail support within Brazilian territory (Art. 8).
+ - Privacy Policy and terms aligned with Brazilian LGPD (Law No. 13,709/2018), built around a 100% Local-First architecture and zero proprietary telemetry.
+ - Express saving clause for non-waivable statutory consumer protection rights (CDC, Law No. 8,078/1990 — Arts. 24, 25, 46, 51 I, 54 §4, and 101 I).
+
+3. NATIVE WINDOWS 11 VISUAL & SHELL INTEGRATION:
+ - Native embedding of the official high-resolution icon (eolo.ico) into the PE resources of compiled binaries (eolo.exe and eolo-cli.exe) via winres, ensuring visual recognition in Windows Explorer and on the Desktop.
+ - Explicit AppUserModelID binding ("fernandoncidade.EoloPlatform") guaranteeing dedicated grouping and correct icon display on the Windows 11 taskbar.
+ - Direct icon injection into eframe's ViewportBuilder for title bar and Alt+Tab rendering.
+
+4. DIDACTIC ANALYTICAL WIND ENGINE (REFERENCE: ABNT NBR 6123:2023):
+ - Reference dataset with 49 Brazilian Air Force (FAB) meteorological stations across all 27 Brazilian states (Ref. Table C.1 and Figure 1).
+ - Study routines for topographic factor S1 (Ref. Item 5.2), roughness factor S2 (Ref. Item 5.3 — Categories I to V, Classes A, B, and C), statistical factor S3 (Ref. Item 5.4 — Groups 1 to 5 with 0.92 cladding reduction), speed Vk, and pressure q.
+ - Continuous didactic interpolation of external coefficients (Cpe/Ce — Ref. Tables 6, 7, 8, 10, 14) and internal pressure (Cpi — Ref. Item 6.3, dominant openings, and eave uplift).
+ - Replacement of full standard text display with bibliographic references exclusively in the "Notices" tab (Help > About Eolo Platform...), strictly honoring ABNT copyrights (All rights reserved; reproduction prohibited without written permission).
+
+5. DYNAMIC 5-TAB INTERFACE, LIVE THEMES & RUNTIME BILINGUALISM:
+ - Instant runtime transition between Dark Engineering and Light Technical themes.
+ - Complete live bilingual switching between Portuguese (BR) and English (US) across the UI, 2D/3D GPU viewer, and exportable calculation reports (HTML, Markdown, JSON).
+ - Compact thin-frame responsive toolbar and standardized 9-tab About dialog.
+ - Standalone command-line utility (eolo-cli.exe) for academic study simulations.
+
+6. ACADEMIC STUDY PURPOSE, ERROR RISK & LIABILITY EXEMPTION NOTICE:
+ - Eolo Platform is intended EXCLUSIVELY for academic study and educational purposes.
+ - The software MAY CONTAIN programming or calculation errors and DOES NOT serve as definitive software for decision-making in production or workplace environments.
+ - All results must be verified manually (against official ABNT copies) or through consolidated Civil Engineering tools under a licensed engineer's supervision (CONFEA/CREA/CAU, Brazilian Laws No. 5,194/1966, No. 6,496/1977 [ART], No. 12,378/2010 [RRT]).
+ - Pursuant to the Brazilian Civil Code (Arts. 186, 392, 393, 421, 927 & 945), CDC (Arts. 6(III), 14(§3)(II) & 39(VIII), preserving non-waivable rights under Arts. 24, 25, 46, 51(I), 54(§4), and 101(I) and Law No. 9,609/1998), and international standards ("AS IS" / "WITH ALL FAULTS", UCC § 2-316, EU Directive 2024/2853 & GNU AGPLv3 Sections 15–16), the software is not suitable as a standalone tool in production.

@@ -1,0 +1,28 @@
+================================================================================
+POLÍTICA DE PRIVACIDADE (PRIVACY POLICY) — EOLO PLATFORM
+================================================================================
+
+Produto: Eolo Platform (eolo.exe e eolo-cli.exe)
+Versão: 2026.12.10.0
+Última atualização: 10 de dezembro de 2026
+Controlador / Desenvolvedor: Fernando Nillsson Cidade (Pessoa Física, Brasil)
+Contato do Encarregado / Suporte: linceu_lighthouse@outlook.com
+Política Pública (HTTPS): https://github.com/fernandoncidade/EoloPlatform_rs/blob/main/docs/privacy-policy.md
+
+1. ARQUITETURA LOCAL-FIRST E AUSÊNCIA DE TELEMETRIA PRÓPRIA
+O Eolo Platform foi projetado sob arquitetura 100% local-first e offline. O aplicativo não realiza conexões de rede externas, não incorpora SDKs de rastreamento, não coleta telemetria própria, não utiliza cookies nem envia projetos de estudo para nuvem ou serviços de terceiros.
+
+2. DADOS ARMAZENADOS LOCALMENTE NO DISPOSITIVO
+Na versão 2026.12.10.0, arquivos de entrada e memoriais (.json, .html, .md) são salvos exclusivamente nos diretórios locais selecionados pelo usuário. Apenas um marcador mínimo de aceite do termo técnico inicial é gravado localmente em %APPDATA%\EoloPlatform\disclaimer_ack.json.
+
+3. SUPORTE VOLUNTÁRIO POR E-MAIL E BASES LEGAIS (LGPD E GDPR)
+O único tratamento eventual de dados pessoais pelo desenvolvedor ocorre quando você envia voluntariamente mensagens ao canal de suporte linceu_lighthouse@outlook.com (tratando endereço de e-mail e conteúdo apenas para atendimento técnico sob consentimento / execução de atendimento — LGPD Lei nº 13.709/2018 art. 7º e GDPR Art. 6), sem compartilhamento comercial com terceiros.
+
+4. MICROSOFT STORE (TELEMETRIA DE PLATAFORMA)
+Ao baixar gratuitamente o pacote oficial pela Microsoft Store, dados agregados de instalação ou diagnóstico da loja são tratados exclusivamente pela Microsoft Corporation segundo a Declaração de Privacidade da Microsoft (https://www.microsoft.com/pt-br/privacy/privacystatement).
+
+5. DIREITOS DOS TITULARES E PROTEÇÃO DE CRIANÇAS E ADOLESCENTES
+Em conformidade com o art. 18 da LGPD e arts. 15 a 22 do GDPR, você pode solicitar confirmação, acesso, correção ou eliminação de e-mails enviados ao suporte pelo contato linceu_lighthouse@outlook.com. O aplicativo e o suporte não são direcionados a menores de 13 anos (COPPA e LGPD art. 14).
+
+6. NATUREZA ACADÊMICA, RISCO DE ERROS E CONFERÊNCIA OBRIGATÓRIA
+Esta aplicação gratuita destina-se a estudos acadêmicos e verificações preliminares; pode conter erros e não deve ser usada como ferramenta única em produção — realize sempre conferência manual e validação em ferramentas consolidadas na Engenharia Civil.

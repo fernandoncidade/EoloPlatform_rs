@@ -1,0 +1,27 @@
+CONTRATO DE LICENÇA DE USUÁRIO FINAL (EULA) — EOLO PLATFORM (MICROSOFT STORE)
+Versão 2026.12.10.0, 10 de dezembro de 2026
+Licenciador e Titular dos Direitos Autorais: Fernando Nillsson Cidade (Pessoa Física, Brasil)
+Suporte Técnico (e-mail): linceu_lighthouse@outlook.com | Loja: Microsoft Store (ID: 9NHTCM7PZ9MM)
+
+1. ACEITAÇÃO, NATUREZA GRATUITA E RELAÇÃO COM A MICROSOFT STORE (SALT)
+Ao instalar ou executar os binários oficiais gratuitos do Eolo Platform (eolo.exe / eolo-cli.exe) obtidos pela Microsoft Store, você concorda com este EULA. Este acordo é celebrado exclusivamente entre você e Fernando Nillsson Cidade; a Microsoft Corporation e suas afiliadas não são partes, não prestam suporte nem assumem responsabilidade pelo aplicativo ou por sua privacidade. A distribuição na Microsoft Store é 100% gratuita, sem cobrança, taxa ou assinatura. Na ausência de termos específicos em eventual listagem ou em caso de conflito quanto às condições padrão de plataforma, aplicam-se os Standard Application License Terms (SALT) da Microsoft. A Microsoft trata eventual telemetria da loja conforme a Declaração de Privacidade da Microsoft (https://www.microsoft.com/pt-br/privacy/privacystatement).
+
+2. ESCOPO HÍBRIDO E NÃO INTERFERÊNCIA COM A GNU AGPLV3
+Este EULA rege apenas os pacotes binários oficiais gratuitos distribuídos na Microsoft Store. O código-fonte público correspondente está licenciado sob a GNU Affero General Public License v3.0 (AGPL-3.0-only), mantendo integralmente as liberdades de estudo, modificação, compilação, redistribuição e eventual exploração econômica permitida pela própria AGPLv3. Nada neste EULA restringe ou impõe ônus adicionais aos direitos previstos na GNU AGPLv3 para o código-fonte.
+
+3. RESERVA DE DIREITOS AUTORAIS SOBRE DOCUMENTAÇÃO E MARCA (AGPLV3 §§ 7(c)/(e))
+A documentação original (manuais, README e guias), os ativos gráficos (.ico/.png), os textos institucionais e as designações "Eolo Platform"™ e "Eolo"™ (sem afirmação de registro perante o INPI) são de titularidade exclusiva de Fernando Nillsson Cidade, com todos os direitos reservados. Forks devem criar documentação, EULA, Política de Privacidade e identidade visual próprios, sem sugerir endosso oficial. Nenhuma norma da ABNT (NBR 6123:2023, NBR 8800:2024, NBR 6118:2023) é reproduzida no aplicativo; constam apenas referências bibliográficas.
+
+4. FINALIDADE ACADÊMICA/AUXILIAR, RISCO DE ERROS E RESPONSABILIDADE TÉCNICA
+O Eolo Platform destina-se prioritariamente a estudos acadêmicos, experimentações, testes, verificações preliminares e comparação de resultados em ações do vento. O USUÁRIO DECLARA CIÊNCIA EXPRESSA DE QUE O SOFTWARE:
+- NÃO substitui a atuação de engenheiros civis/estruturais, arquitetos ou profissionais legalmente habilitados e credenciados (CONFEA/CREA/CAU — Leis nº 5.194/1966, nº 6.496/1977 [ART], nº 12.378/2010 [RRT], Código Penal art. 256 e CDC art. 39, VIII);
+- NÃO deve ser considerado ferramenta profissional plenamente validada, infalível ou adequada por si só para fundamentar decisões técnicas definitivas;
+- NÃO deve ser utilizado como única ferramenta de cálculo, dimensionamento, análise ou validação em projetos destinados à execução ou aplicação profissional em produção;
+- PODE apresentar erros de codificação, inconsistências matemáticas, limitações de modelagem, instabilidades e resultados incorretos;
+- EXIGE conferência manual independente de entradas e saídas, validação junto a normas oficiais e uso complementar de ferramentas consolidadas na Engenharia Civil.
+
+5. VALIDADE TÉCNICA (LEI Nº 9.609/1998) E DIREITOS DO CONSUMIDOR (CDC)
+Nos termos dos arts. 7º e 8º da Lei nº 9.609/1998, fixa-se validade técnica de 12 (doze) meses a partir de 10 de dezembro de 2026 (ou até versão posterior), com suporte gratuito e não emergencial via linceu_lighthouse@outlook.com. Por tratar-se de fornecimento gratuito de benesse, aplicam-se os arts. 392 e 393 do Código Civil (respondendo o autor apenas por dolo, sem garantia de adequação para produção). NENHUMA CLÁUSULA DESTE EULA EXCLUI OU ATENUA DIREITOS INDISPONÍVEIS PREVISTOS NO CÓDIGO DE DEFESA DO CONSUMIDOR (LEI Nº 8.078/1990 — ARTS. 24, 25, 46, 51 I, 54 §4º E 101 I), NEM GARANTIAS LEGAIS IMPERATIVAS DA UNIÃO EUROPEIA (DIRETIVA 2024/2853 E CYBER RESILIENCE ACT) OU DO REINO UNIDO QUANDO APLICÁVEIS.
+
+6. ISENÇÃO DE GARANTIAS E LEI APLICÁVEL ("AS IS")
+O SOFTWARE É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA" ("AS IS"), SEM GARANTIAS EXPRESSAS OU IMPLÍCITAS DE COMERCIABILIDADE OU ADEQUAÇÃO A UM PROPÓSITO ESPECÍFICO DE PRODUÇÃO, NA MÁXIMA EXTENSÃO PERMITIDA EM LEI. Aplica-se a legislação brasileira, resguardado ao consumidor o foro de seu domicílio (CDC art. 101, I) e, nas demais hipóteses, o foro do domicílio do Licenciador no Brasil.

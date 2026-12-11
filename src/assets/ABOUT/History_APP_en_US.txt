@@ -1,0 +1,35 @@
+================================================================================
+PROJECT HISTORY & EVOLUTION — EOLO PLATFORM
+================================================================================
+
+Product: Eolo Platform (Wind Actions on Buildings — Ref. ABNT NBR 6123:2023)
+Current Version: 2026.12.10.0
+Date: December 10, 2026
+Author: Fernando Nillsson Cidade (Brazil) | Support: linceu_lighthouse@outlook.com
+
+--------------------------------------------------------------------------------
+1. CONCEPTION AND ACADEMIC PURPOSE
+--------------------------------------------------------------------------------
+Eolo Platform was conceived to support academic study, experimentation, and didactic research on wind loads on buildings, using ABNT NBR 6123:2023 (with study outputs aligned to NBR 8800:2024 and NBR 6118:2023) strictly as bibliographic reference without reproducing copyrighted ABNT texts.
+
+--------------------------------------------------------------------------------
+2. NATIVE TRANSITION TO RUST (2024 EDITION)
+--------------------------------------------------------------------------------
+The architecture was implemented natively in Rust featuring a GPU-accelerated egui/eframe/wgpu GUI, embedded SQLite engine, and standalone CLI utility (`eolo-cli.exe`), avoiding heavy external runtimes and ensuring strictly offline local-first execution.
+
+--------------------------------------------------------------------------------
+3. FEATURES IMPLEMENTED FOR STUDY AND PRELIMINARY CHECKS
+--------------------------------------------------------------------------------
+- Reference dataset covering 49 FAB meteorological stations across 27 Brazilian states;
+- Educational routines for S1, S2, and S3 factors, external coefficients Cpe/Ce, internal Cpi pressure, and eave uplift envelopes;
+- Interactive 2D/3D GPU viewport with pressure/suction vectors alongside HTML, Markdown, and JSON calculation report export.
+
+--------------------------------------------------------------------------------
+4. VERSION 2026.12.10.0 MILESTONE — LEGAL COMPLIANCE, MICROSOFT STORE & STABILITY
+--------------------------------------------------------------------------------
+Version 2026.12.10.0 consolidates 100% free Microsoft Store distribution (MSIX) under a transparent hybrid model (GNU AGPLv3 for public source code, All Rights Reserved over original docs and branding, and free Store EULA/CLC terms for official binaries), adds the mandatory first-launch technical disclaimer dialog (`DisclaimerDialog`), aligns bilingual copyright/privacy records, and prunes third-party license texts to the 12 dependencies actually used.
+
+--------------------------------------------------------------------------------
+5. MANDATORY WARNING AGAINST ERRORS AND STANDALONE PRODUCTION RELIANCE
+--------------------------------------------------------------------------------
+This software is intended for academic study and preliminary evaluation, does not replace a licensed engineer (CREA/CAU), may contain coding or mathematical errors, and MUST NOT be relied upon as a sole production tool; always perform manual verification and cross-check outputs with consolidated industry software.

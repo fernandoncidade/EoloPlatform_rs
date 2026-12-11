@@ -1,0 +1,35 @@
+================================================================================
+HISTÓRICO E EVOLUÇÃO DO PROJETO — EOLO PLATFORM
+================================================================================
+
+Produto: Eolo Platform (Ações de Vento em Edificações — Ref. ABNT NBR 6123:2023)
+Versão Atual: 2026.12.10.0
+Data: 10 de dezembro de 2026
+Autor: Fernando Nillsson Cidade (Brasil) | Suporte: linceu_lighthouse@outlook.com
+
+--------------------------------------------------------------------------------
+1. CONCEPÇÃO E PROPÓSITO ACADÊMICO
+--------------------------------------------------------------------------------
+O Eolo Platform nasceu com o propósito de apoiar estudos acadêmicos, experimentações e pesquisas didáticas sobre ações do vento em edificações, utilizando como referência bibliográfica a ABNT NBR 6123:2023 (com interoperabilidade de estudo para NBR 8800:2024 e NBR 6118:2023), sem reproduzir conteúdo protegido da ABNT.
+
+--------------------------------------------------------------------------------
+2. TRANSIÇÃO NATIVA PARA RUST (EDIÇÃO 2024)
+--------------------------------------------------------------------------------
+A arquitetura foi implementada nativamente em Rust com interface GPU via egui/eframe/wgpu, banco SQLite embarcado e utilitário headless de linha de comando (`eolo-cli.exe`), eliminando dependências pesadas e mantendo operação 100% offline/local-first.
+
+--------------------------------------------------------------------------------
+3. RECURSOS IMPLEMENTADOS PARA ESTUDO E PRÉ-ANÁLISE
+--------------------------------------------------------------------------------
+- Base referencial com 49 estações meteorológicas da FAB e 27 UFs;
+- Rotinas didáticas de fatores S1, S2 e S3, pressões externas Cpe/Ce, pressão interna Cpi e arranque de beirais;
+- Visualizador 2D/3D GPU com vetores de pressão e sucção, além de exportação de memoriais de estudo em HTML, Markdown e JSON.
+
+--------------------------------------------------------------------------------
+4. MARCO DA VERSÃO 2026.12.10.0 — CONFORMIDADE JURÍDICA, MICROSOFT STORE E ESTABILIDADE
+--------------------------------------------------------------------------------
+A versão 2026.12.10.0 consolida a distribuição 100% gratuita na Microsoft Store (MSIX) sob arquitetura híbrida transparente (GNU AGPLv3 para o código-fonte, reserva de direitos autorais sobre documentação e marca originais, e termos gratuitos EULA/CLC para os binários da Store), incorpora termo técnico obrigatório na primeira execução (`DisclaimerDialog`), padroniza o registro `AVISO DE COPYRIGHT E MARCAS_pt_BR.txt` e enxuga as licenças de terceiros às 12 dependências efetivamente utilizadas.
+
+--------------------------------------------------------------------------------
+5. RESSALVA OBRIGATÓRIA CONTRA ERROS E USO ISOLADO EM PRODUÇÃO
+--------------------------------------------------------------------------------
+Este aplicativo destina-se a estudos acadêmicos e verificações preliminares, não substitui engenheiro habilitado (CREA/CAU), pode conter erros matemáticos ou de codificação e NÃO deve ser usado como ferramenta única em produção; exija sempre conferência manual e uso complementar de ferramentas consolidadas no mercado.

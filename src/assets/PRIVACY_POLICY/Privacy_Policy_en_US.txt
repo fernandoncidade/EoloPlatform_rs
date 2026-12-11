@@ -1,0 +1,28 @@
+================================================================================
+PRIVACY POLICY — EOLO PLATFORM
+================================================================================
+
+Product: Eolo Platform (eolo.exe and eolo-cli.exe)
+Version: 2026.12.10.0
+Last updated: December 10, 2026
+Data Controller / Developer: Fernando Nillsson Cidade (Natural Person, Brazil)
+Privacy & Support Contact: linceu_lighthouse@outlook.com
+Public Policy URL (HTTPS): https://github.com/fernandoncidade/EoloPlatform_rs/blob/main/docs/privacy-policy.md
+
+1. LOCAL-FIRST ARCHITECTURE AND ZERO PROPRIETARY TELEMETRY
+Eolo Platform operates strictly offline under a 100% local-first design. The application establishes no outbound network connections, embeds no analytics or advertising SDKs, collects zero proprietary telemetry, and never uploads study files to cloud servers.
+
+2. DATA STORED LOCALLY ON YOUR DEVICE
+In version 2026.12.10.0, calculation projects and exported reports (.json, .html, .md) are saved solely to local folders chosen by the user. Only a minimal local acknowledgment flag for the startup technical notice is stored at %APPDATA%\EoloPlatform\disclaimer_ack.json.
+
+3. VOLUNTARY SUPPORT E-MAIL AND LAWFUL BASIS (LGPD & GDPR)
+Personal data processing by the developer occurs strictly if you voluntarily send support inquiries to linceu_lighthouse@outlook.com (processing your e-mail address and inquiry solely to provide technical support under consent / legitimate request — Brazilian LGPD Law No. 13,709/2018 Art. 7 and EU GDPR Art. 6), with zero commercial sharing.
+
+4. MICROSOFT STORE PLATFORM TELEMETRY
+When downloading the free official package via the Microsoft Store, store-level acquisition or crash telemetry is processed solely by Microsoft Corporation under the Microsoft Privacy Statement (https://www.microsoft.com/en-us/privacy/privacystatement).
+
+5. DATA SUBJECT RIGHTS AND CHILDREN'S PRIVACY
+Under LGPD Art. 18 and GDPR Arts. 15–22, you may request confirmation, access, correction, or deletion of support emails via linceu_lighthouse@outlook.com. The software and support channels are not directed to children under 13 years of age (COPPA and LGPD Art. 14).
+
+6. ACADEMIC PURPOSE, ERROR RISK & MANDATORY VERIFICATION
+This free application is intended for academic study and preliminary evaluation; it may contain errors and must not serve as a sole production tool — always perform manual checks and validate outputs with consolidated Civil Engineering software.

@@ -1,0 +1,27 @@
+END USER LICENSE AGREEMENT (EULA) — EOLO PLATFORM (MICROSOFT STORE)
+Version 2026.12.10.0, December 10, 2026
+Licensor and Copyright Holder: Fernando Nillsson Cidade (Natural Person, Brazil)
+Support (e-mail): linceu_lighthouse@outlook.com | Store Listing: Microsoft Store (ID: 9NHTCM7PZ9MM)
+
+1. ACCEPTANCE, FREE DISTRIBUTION AND MICROSOFT STORE TERMS (SALT)
+By installing or running official free binary packages of Eolo Platform (eolo.exe / eolo-cli.exe) obtained via the Microsoft Store, you agree to this EULA. This agreement is solely between you and Fernando Nillsson Cidade; Microsoft Corporation and its affiliates are not parties hereto and owe no support, warranty, or privacy obligation for the application. Distribution on the Microsoft Store is 100% free of charge, with no fees or subscriptions. Where additional license terms do not address platform defaults, Microsoft's Standard Application License Terms (SALT) apply. Store platform telemetry is governed by the Microsoft Privacy Statement (https://www.microsoft.com/en-us/privacy/privacystatement).
+
+2. HYBRID LICENSING SCOPE AND NON-INTERFERENCE WITH GNU AGPLV3
+This EULA governs solely official unmodified free binaries distributed through the Microsoft Store. The public source code is licensed under GNU Affero General Public License v3.0 (AGPL-3.0-only), preserving all rights to study, modify, compile, redistribute, and sell modified or unmodified source-based versions under AGPLv3. Nothing herein restricts rights granted under GNU AGPLv3.
+
+3. COPYRIGHT RESERVATION OVER DOCUMENTATION AND BRANDING (AGPLV3 §§ 7(c)/(e))
+Original documentation (manuals, README, and guides), visual assets (.ico/.png), institutional notices, and the unregistered trademarks "Eolo Platform"™ and "Eolo"™ remain exclusively owned by Fernando Nillsson Cidade with all rights reserved. Downstream forks must prepare their own documentation, EULA, Privacy Policy, and branding without implying author endorsement. No ABNT standards (NBR 6123:2023, NBR 8800:2024, NBR 6118:2023) are reproduced herein; only bibliographic references are displayed.
+
+4. ACADEMIC/AUXILIARY PURPOSE, ERROR RISK AND ENGINEERING LIABILITY
+Eolo Platform is intended primarily for academic study, experimentation, testing, preliminary checks, and result comparison on building wind actions. YOU EXPRESSLY ACKNOWLEDGE THAT THE SOFTWARE:
+- DOES NOT replace legally qualified civil/structural engineers, architects, or accredited specialists (CONFEA/CREA/CAU — Brazilian Laws No. 5,194/1966, No. 6,496/1977 [ART], No. 12,378/2010 [RRT], Criminal Code Art. 256);
+- MUST NOT be considered a comprehensively validated, infallible professional tool adequate on its own for definitive engineering decisions;
+- MUST NOT be used as the sole calculation, sizing, analysis, or validation tool in projects intended for construction or production execution;
+- MAY contain coding bugs, mathematical inconsistencies, modeling limitations, instabilities, and incorrect outputs;
+- REQUIRES independent manual verification of all inputs and outputs, norm compliance verification, and complementary use of consolidated Civil Engineering tools.
+
+5. STATUTORY SAVINGS CLAUSE AND BRAZILIAN / INTERNATIONAL CONSUMER RIGHTS
+Pursuant to Brazilian Software Law No. 9,609/1998 Arts. 7 & 8, technical validity runs for 12 (twelve) months from December 10, 2026 (or until superseded), with complimentary non-urgent email support at linceu_lighthouse@outlook.com. Given 100% gratuitous provision, Brazilian Civil Code Art. 392 applies (liability strictly limited to willful misconduct). NOTHING HEREIN EXCLUDES OR LIMITS NON-WAIVABLE CONSUMER PROTECTIONS UNDER BRAZILIAN CDC (LAW NO. 8,078/1990 — ARTS. 24, 25, 46, 51 I, 54 §4 AND 101 I), EU DIRECTIVE 2024/2853, THE EU CYBER RESILIENCE ACT, OR MANDATORY UK STATUTORY RIGHTS WHERE APPLICABLE.
+
+6. CONSPICUOUS DISCLAIMER OF WARRANTIES AND LIMITATION OF LIABILITY (UCC § 2-316)
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "WITH ALL FAULTS", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PRODUCTION PURPOSE, OR NON-INFRINGEMENT. THE LICENSOR SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PRODUCTION LOSSES. Brazilian law governs, preserving consumer domicile venue where CDC applies (Art. 101 I) or Licensor's domicile in Brazil otherwise.

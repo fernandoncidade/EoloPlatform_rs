@@ -1,0 +1,29 @@
+================================================================================
+LIABILITY LIMITATION CLAUSES AND LICENSING CLARIFICATION (CLC)
+================================================================================
+Version 2026.12.10.0, December 10, 2026
+Product: Eolo Platform (eolo.exe and eolo-cli.exe)
+Copyright Holder: Fernando Nillsson Cidade (Natural Person, Brazil)
+Support Channel (e-mail): linceu_lighthouse@outlook.com
+Store: Microsoft Store (ID: 9NHTCM7PZ9MM) | AppUserModelID: fernandoncidade.EoloPlatform
+
+1. PURPOSE AND LEGAL NATURE OF THIS INSTRUMENT
+This document sets out the Liability Limitation Clauses (CLC) and clarifies the structural boundary between open-source code, reserved original documentation/branding, and official free binaries distributed via the Microsoft Store. It supplements the free Store EULA without fees and without limiting freedoms under GNU AGPLv3.
+
+2. HYBRID LICENSING MATRIX (THREE DISTINCT LAYERS)
+- Layer 1 — Source Code (AGPL-3.0-only): Rust source code on GitHub is licensed strictly under GNU Affero General Public License v3.0 (LICENSE file), granting freedom to study, modify, compile, redistribute, and sell subject to full AGPLv3 compliance (including Section 13 network interaction).
+- Layer 2 — Free Official Microsoft Store Binaries (EULA + CLC): Official zero-cost MSIX packages distributed on the Microsoft Store are governed by Store EULA/CLC terms (respecting Microsoft SALT defaults where applicable), with zero payment or subscription.
+- Layer 3 — Documentation, Institutional Assets & Branding ("Eolo Platform"™): README, manuals, docs/, icons, and src/assets/ texts are copyright-reserved works. Forks must author independent docs and branding (AGPLv3 §§ 7(c)/(e)).
+
+3. EXPRESS TECHNICAL LIABILITY LIMITATION CLAUSES
+Users of free official binaries or source-compiled builds expressly agree and acknowledge that Eolo Platform:
+- Is intended primarily for academic study, experimentation, testing, preliminary checks, and result comparison (Ref. ABNT NBR 6123:2023, NBR 8800:2024, NBR 6118:2023, without reproducing copyrighted standards);
+- Does not replace a legally qualified civil/structural engineer or accredited professional (CONFEA/CREA/CAU — Brazilian Laws No. 5,194/1966, No. 6,496/1977 [ART], No. 12,378/2010 [RRT], Criminal Code Art. 256);
+- Must not be considered a validated professional tool or relied upon alone in production, construction design, bidding, or structural execution;
+- May contain coding errors, mathematical inconsistencies, modeling limitations, instabilities, and incorrect results;
+- Demands mandatory manual verification against official standards and complementary use of consolidated Civil Engineering software tools.
+
+4. GRATUITOUS LEGAL REGIME AND MANDATORY RIGHTS SAVING CLAUSE
+4.1. Technical Validity (Brazilian Law No. 9,609/1998, Arts. 7 & 8): 12-month technical validity from December 10, 2026, with free non-urgent email support at linceu_lighthouse@outlook.com.
+4.2. Free Provision & Civil Liability (Civil Code Arts. 186, 392, 393, 927, 945): Given 100% free distribution, liability is strictly limited by law (willful misconduct or mandatory statutory grounds), excluding production losses.
+4.3. CDC and International Mandatory Carve-Outs: Nothing herein excludes non-waivable rights under Brazilian CDC (Arts. 24, 25, 46, 51 I, 54 §4, 101 I), EU Directive 2024/2853, the EU Cyber Resilience Act, or equivalent consumer protections; "AS IS" and UCC § 2-316 disclaimers apply to the maximum lawful extent.

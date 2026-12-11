@@ -1,0 +1,30 @@
+================================================================================
+ABOUT EOLO PLATFORM — WIND ACTIONS ON BUILDINGS (REF. ABNT NBR 6123:2023)
+================================================================================
+
+Product: Eolo Platform (eolo.exe and eolo-cli.exe)
+Version: 2026.12.10.0
+Publication Date: December 10, 2026
+Author & Copyright Holder: Fernando Nillsson Cidade (Natural Person, Brazil)
+Official Support Channel (e-mail): linceu_lighthouse@outlook.com
+Public Repository (GitHub): https://github.com/fernandoncidade/EoloPlatform_rs
+Microsoft Store ID: 9NHTCM7PZ9MM
+AppUserModelID: fernandoncidade.EoloPlatform
+
+Copyright (C) 2025-2026 Fernando Nillsson Cidade. All rights reserved over original documentation and brand.
+
+1. PURPOSE AND MANDATORY ENGINEERING DISCLAIMERS (ACADEMIC & AUXILIARY STUDY)
+Eolo Platform is a free computational tool built natively in Rust (2024 Edition) with an egui/eframe/wgpu UI and local SQLite persistence for academic study, experimentation, testing, preliminary checks, and result comparison in structural wind analysis (bibliographic reference: ABNT NBR 6123:2023, without reproducing copyrighted standards).
+- It does not replace legally qualified civil/structural engineers or accredited professionals (CONFEA/CREA/CAU — Brazilian Laws No. 5,194/1966, No. 6,496/1977 [ART], and No. 12,378/2010 [RRT]).
+- It must not be regarded as a fully validated, infallible professional tool sufficient on its own to ground definitive engineering decisions.
+- It must not be used as the sole calculation, sizing, analysis, or validation tool in projects intended for construction or production execution.
+- It may contain coding errors, mathematical inconsistencies, modeling limitations, numerical instabilities, and incorrect results.
+- It demands independent manual verification of all inputs and outputs, norm checking, and complementary use of consolidated Civil Engineering software tools.
+
+2. HYBRID LICENSING MODEL AND AUTHORSHIP RESERVATION
+- Source Code (GitHub): Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0-only), ensuring freedom to study, modify, compile, redistribute, and sell versions in full compliance with AGPLv3.
+- Free Official Binaries (Microsoft Store): Distributed free of charge under dedicated Microsoft Store EULA/CLC terms, without restricting any rights granted by AGPLv3 over the source code.
+- Original Documentation, Institutional Assets & Branding ("Eolo Platform"™): Subject to reserved copyright and trademark rights; forks must author their own documentation, EULA, Privacy Policy, and branding (AGPLv3 §§ 7(c)/(e)).
+
+3. LOCAL-FIRST ARCHITECTURE AND PRIVACY
+The software runs 100% offline with zero proprietary telemetry, writing project files strictly upon user action alongside a local acknowledgment record at %APPDATA%\EoloPlatform\disclaimer_ack.json.

@@ -1,0 +1,28 @@
+================================================================================
+AVISO DE COPYRIGHT E MARCAS (™) — EOLO PLATFORM
+================================================================================
+
+Produto: Eolo Platform (Eolo) — Binários: eolo.exe e eolo-cli.exe
+Versão: 2026.12.10.0
+Data: 10 de dezembro de 2026
+Autor e Titular dos Direitos Autorais: Fernando Nillsson Cidade (Pessoa Física, Brasil)
+Canal Oficial de Suporte: linceu_lighthouse@outlook.com
+Repositório Público (GitHub): https://github.com/fernandoncidade/EoloPlatform_rs
+ID na Microsoft Store: 9NHTCM7PZ9MM
+
+Copyright (C) 2025-2026 Fernando Nillsson Cidade. Todos os direitos reservados sobre documentação, identidade visual e materiais institucionais originais.
+
+1. TITULARIDADE EXCLUSIVA E DISTINÇÃO ENTRE CÓDIGO E DOCUMENTAÇÃO
+O software Eolo Platform (executáveis eolo.exe e eolo-cli.exe), sua arquitetura em Rust e seus materiais documentais originais são obras intelectuais de autoria de Fernando Nillsson Cidade, protegidas pela Lei nº 9.609/1998, pela Lei nº 9.610/1998 e pela Convenção de Berna:
+- Código-Fonte (GitHub): Licenciado sob a GNU Affero General Public License v3.0 (AGPL-3.0-only — texto integral em LICENSE), assegurando acesso, modificação, compilação, redistribuição e eventual exploração econômica permitida pela própria licença mediante cumprimento integral de suas condições.
+- Binários Oficiais Gratuitos (Microsoft Store): Distribuídos gratuitamente sob o Contrato de Licença de Usuário Final (EULA) e as Cláusulas de Limitação de Responsabilidade (CLC) da Microsoft Store, sem restringir direitos concedidos pela GNU AGPLv3 sobre o código-fonte.
+- Documentação Original e Materiais Institucionais (Todos os Direitos Reservados): Manuais (MANUAL.md), README.md, textos em docs/ e arquivos institucionais em src/assets/ permanecem sob titularidade exclusiva do autor original. Forks deverão elaborar e manter documentação, EULA, Política de Privacidade e textos institucionais próprios.
+
+2. PROTEÇÃO DE MARCAS, AUTORIA E IDENTIDADE VISUAL ("Eolo Platform"™ / "Eolo"™)
+As designações "Eolo Platform"™, "Eolo"™, logotipos, ícones (.ico/.png), capturas oficiais e demais elementos de identidade visual constituem sinais distintivos de titularidade de Fernando Nillsson Cidade (sinal utilizado sem alegação de registro formal vigente junto ao INPI, identificado pelo símbolo ™). Nos termos das Seções 7(c) e 7(e) da GNU AGPLv3, a licença do código-fonte NÃO concede autorização para usar o nome, marca, logotipo ou imagem do autor original para promover ou sugerir endosso oficial a versões modificadas ou derivadas; projetos derivados devem adotar denominação e ícones próprios (compilando sem a feature `official-branding`).
+
+3. COMPONENTES DE TERCEIROS E NORMAS DA ABNT
+As bibliotecas e fontes de terceiros permanecem sob seus respectivos copyrights (MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC, Zlib, BSL-1.0, Unicode-3.0, OFL-1.1, Ubuntu Font Licence 1.0 e Domínio Público/SQLite), listadas em src/assets/NOTICES/. As normas ABNT NBR 6123:2023, NBR 8800:2024 e NBR 6118:2023 pertencem exclusivamente à ABNT e não são reproduzidas no software.
+
+4. ADVERTÊNCIA ACADÊMICA, RISCO DE ERROS E NÃO USO ISOLADO EM PRODUÇÃO
+Aplicativo auxiliar gratuito voltado prioritariamente a estudos acadêmicos e verificações preliminares; NÃO substitui engenheiro ou arquiteto legalmente habilitado (CONFEA/CREA/CAU), pode conter erros de codificação ou inconsistências matemáticas e NÃO deve ser utilizado isoladamente em produção ou projetos reais sem conferência manual e validação em ferramentas consolidadas de Engenharia Civil.

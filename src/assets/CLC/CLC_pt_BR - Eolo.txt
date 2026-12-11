@@ -1,0 +1,29 @@
+================================================================================
+CLÁUSULAS DE LIMITAÇÃO DE RESPONSABILIDADE E ESCOPO DE LICENCIAMENTO (CLC)
+================================================================================
+Versão 2026.12.10.0, 10 de dezembro de 2026
+Produto: Eolo Platform (eolo.exe e eolo-cli.exe)
+Titular dos Direitos Autorais: Fernando Nillsson Cidade (Pessoa Física, Brasil)
+Suporte Técnico (e-mail): linceu_lighthouse@outlook.com
+Loja: Microsoft Store (ID: 9NHTCM7PZ9MM) | AppUserModelID: fernandoncidade.EoloPlatform
+
+1. OBJETIVO E NATUREZA JURÍDICA DO INSTRUMENTO
+Este documento detalha as Cláusulas de Limitação de Responsabilidade (CLC) e o esclarecimento estrutural da separação entre código-fonte aberto, ativos documentais reservados e binários gratuitos oficiais distribuídos na Microsoft Store. Trata-se de instrumento complementar ao EULA gratuito da Store, sem cobrança pecuniária e sem qualquer interferência sobre as permissões concedidas pela GNU AGPLv3.
+
+2. MATRIZ DE LICENCIAMENTO HÍBRIDO (TRÊS CAMADAS DISTINTAS)
+- Camada 1 — Código-Fonte (AGPL-3.0-only): O código-fonte em Rust publicado no GitHub é regido integralmente pela GNU Affero General Public License v3.0 (arquivo LICENSE), garantindo liberdade de estudo, modificação, compilação, redistribuição e comercialização compatível com a AGPLv3 (incluindo Seção 13 para uso em rede).
+- Camada 2 — Binários Oficiais Gratuitos na Microsoft Store (EULA + CLC): Os pacotes MSIX gratuitos publicados pelo autor na Microsoft Store submetem-se ao EULA/CLC específicos (respeitados os SALT da Microsoft Store quando aplicáveis), sem taxas ou assinaturas.
+- Camada 3 — Documentação, Textos Institucionais e Marca ("Eolo Platform"™): README, manuais, guias em docs/, ícones e ativos de src/assets/ são obras autorais reservadas. Forks devem criar sua própria documentação e marca (AGPLv3 §§ 7(c)/(e)).
+
+3. CLÁUSULAS EXPRESSAS DE LIMITAÇÃO DE RESPONSABILIDADE TÉCNICA
+O usuário dos aplicativos oficiais gratuitos ou de compilações derivadas reconhece expressamente que o Eolo Platform:
+- Destina-se prioritariamente a estudos acadêmicos, experimentações, testes, verificações preliminares e comparação de resultados (Ref. ABNT NBR 6123:2023, NBR 8800:2024 e NBR 6118:2023, sem reprodução das normas);
+- Não substitui engenheiro civil/estrutural ou profissional legalmente habilitado (CONFEA/CREA/CAU — Leis nº 5.194/1966, nº 6.496/1977 [ART], nº 12.378/2010 [RRT], CP art. 256);
+- Não deve ser considerado ferramenta profissional validada nem utilizado isoladamente em produção, projetos executivos, licitações ou execução de obras;
+- Pode conter erros de codificação, inconsistências matemáticas, limitações de modelagem, instabilidades e resultados incorretos;
+- Exige conferência manual obrigatória de cálculos, confrontação com normas oficiais e validação por ferramentas consolidadas na Engenharia Civil.
+
+4. REGIME JURÍDICO GRATUITO E RESSALVA DE DIREITOS IRRENUNCIÁVEIS
+4.1. Prazo de Validade Técnica (Lei nº 9.609/1998, arts. 7º e 8º): Validade técnica de 12 meses a contar de 10 de dezembro de 2026, com atendimento gratuito não emergencial via linceu_lighthouse@outlook.com.
+4.2. Gratuidade e Responsabilidade Civil (Código Civil, arts. 186, 392, 393, 927 e 945): Tratando-se de distribuição gratuita, o autor responde apenas nos limites legais (dolo ou garantias imperativas aplicáveis), sem obrigação por lucros cessantes ou danos indiretos em produção.
+4.3. Preservação do CDC e Normas Internacionais: Nenhuma cláusula exclui direitos indisponíveis do CDC (arts. 24, 25, 46, 51 I, 54 §4º e 101 I), da Diretiva UE 2024/2853, do Cyber Resilience Act ou equivalente em vigor, aplicando-se as ressalvas "AS IS" e UCC § 2-316 na extensão permitida em lei.

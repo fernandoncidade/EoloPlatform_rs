@@ -1,0 +1,30 @@
+================================================================================
+SOBRE O EOLO PLATFORM — AÇÕES DE VENTO EM EDIFICAÇÕES (REF. NBR 6123:2023)
+================================================================================
+
+Produto: Eolo Platform (eolo.exe e eolo-cli.exe)
+Versão: 2026.12.10.0
+Data de Publicação: 10 de dezembro de 2026
+Autor e Titular dos Direitos Autorais: Fernando Nillsson Cidade (Pessoa Física, Brasil)
+Canal Oficial de Suporte (e-mail): linceu_lighthouse@outlook.com
+Repositório Público (GitHub): https://github.com/fernandoncidade/EoloPlatform_rs
+ID na Microsoft Store: 9NHTCM7PZ9MM
+AppUserModelID: fernandoncidade.EoloPlatform
+
+Copyright (C) 2025-2026 Fernando Nillsson Cidade. Todos os direitos reservados sobre documentação e marca originais.
+
+1. FINALIDADE E AVISOS OBRIGATÓRIOS (ESTUDOS ACADÊMICOS E USO AUXILIAR)
+O Eolo Platform é uma ferramenta computacional gratuita desenvolvida em Rust (Edição 2024) com interface gráfica egui/eframe/wgpu e banco SQLite local para estudos acadêmicos, experimentações, testes, verificações preliminares e comparação de resultados em ações do vento (referência bibliográfica: ABNT NBR 6123:2023, sem reprodução de normas protegidas).
+- Não substitui engenheiros civis/estruturais ou outros profissionais legalmente habilitados e credenciados (CONFEA/CREA/CAU — Leis nº 5.194/1966, nº 6.496/1977 [ART] e nº 12.378/2010 [RRT]).
+- Não deve ser considerado ferramenta profissional plenamente validada, infalível ou adequada por si só para fundamentar decisões técnicas definitivas.
+- Não deve ser utilizado como única ferramenta de cálculo, dimensionamento, análise ou validação em projetos destinados à execução ou aplicação profissional em produção.
+- Pode apresentar erros de codificação, inconsistências matemáticas, limitações de modelagem, instabilidades numéricas e resultados incorretos.
+- Exige conferência manual independente de entradas e saídas, validação das hipóteses normativas e uso complementar de ferramentas consolidadas na Engenharia Civil.
+
+2. MODELO HÍBRIDO DE LICENCIAMENTO E RESERVA DE AUTORIA
+- Código-Fonte (GitHub): Licenciado sob a GNU Affero General Public License v3.0 (AGPL-3.0-only), assegurando acesso, estudo, modificação, compilação, redistribuição e comercialização nos termos integrais da AGPLv3.
+- Binários Oficiais Gratuitos (Microsoft Store): Distribuídos sem qualquer cobrança sob o EULA/CLC específicos da Microsoft Store, sem restringir as liberdades concedidas pela AGPLv3 sobre o código-fonte.
+- Documentação Original, Ativos Institucionais e Marca ("Eolo Platform"™): Protegidos por direitos autorais reservados; forks devem redigir documentação, EULA, Política de Privacidade e identidade visual próprios (AGPLv3 §§ 7(c)/(e)).
+
+3. ARQUITETURA LOCAL-FIRST E PRIVACIDADE
+O aplicativo opera 100% offline e sem telemetria própria, gravando projetos apenas mediante ação do usuário e registro local do termo inicial em %APPDATA%\EoloPlatform\disclaimer_ack.json.
